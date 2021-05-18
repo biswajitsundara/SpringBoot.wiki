@@ -21,3 +21,10 @@ Spring Boot is an open source Java-based framework used to create a micro Servic
 * This is another way of creating spring boot project
 * Just right click on the project explorer free space
 * New -> Spring starter project
+
+## Configuration
+* Spring boot comes with all default configurations
+* However if we wish to change and configure things then we need to use `application.properties` file
+* For example if we want to change the server port number then `server.port = 9090`
+* The file should be at src/main/resources
+* Ref https://docs.spring.io/spring-boot/docs/current/reference/html/appendix-application-properties.html
