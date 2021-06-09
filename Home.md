@@ -28,3 +28,7 @@ Spring Boot is an open source Java-based framework used to create a micro Servic
 * For example if we want to change the server port number then `server.port = 9090`
 * The file should be at src/main/resources
 * Ref https://docs.spring.io/spring-boot/docs/current/reference/html/appendix-application-properties.html
+
+## My SQL Installation
+* For storing the data we can use any database like My SQL, Mango DB etc
+* Check this link on how we can install My SQL - https://www.youtube.com/watch?v=OM4aZJW_Ojs
