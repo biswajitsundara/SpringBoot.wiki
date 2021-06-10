@@ -29,4 +29,45 @@ public class WishController {
    }
 }
 </pre>
-We can see the difference in above codes.
+We can see the difference in above codes. @RestController is a good choice if we are developing REST services. 
+
+## Difference between @RequestMapping & @GetMapping
+* Both annotations are used to map request handler paths onto specific handler methods
+* @RequestMapping annotation is lengthy and requires more typing than @GetMapping method
+* @GetMapping is a composed annotation that acts as a shortcut for @RequestMapping
+* Best practice is to use `@RequestMapping at class level` and `@GetMapping at method-level`
+
+<b>Example1</b>
+<pre>
+@RestController
+public class AttendanceController {
+
+	@GetMapping("/present")
+	public String prsent() {
+		return "Student is present";
+	}
+	
+	@RequestMapping(method = RequestMethod.GET, value="/absent")
+	public String absent() {
+		return "Student is absent";
+	}
+}
+</pre>
+
+<b>Example2</b>
+<pre>
+@RestController
+@RequestMapping(value="/api/v1/attendance")
+public class AttendanceController {
+
+	@GetMapping("/present")
+	public String prsent() {
+		return "Student is present";
+	}
+	
+	@GetMapping("/absent")
+	public String absent() {
+		return "Student is absent";
+	}
+}
+</pre>
