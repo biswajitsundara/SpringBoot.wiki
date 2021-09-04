@@ -1,0 +1,1 @@
+* Use RequestMapping at the class level and then @GetMapping or @PostMapping at the method level
